@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-07",
+  "statusLabel": "Lege adoptată, în curs de promulgare",
+  "headline": "Ce schimbă legea nouă la controlul rutier",
+  "paragraphs": [
+    "Camera Deputaților a adoptat pe 18.11.2026, ca for decizional, o lege care permite să prezinți la controlul rutier o copie fizică sau electronică a buletinului. Legea a fost trimisă la promulgare. La data ultimei verificări nu am găsit confirmarea publicării ei în Monitorul Oficial.",
+    "Permisul de conducere și certificatul de înmatriculare (talonul) emise în România ar urma să fie verificate de polițist în bazele de date, nu cerute în original.",
+    "Regula nu se aplică actelor emise în străinătate. Dacă ai permis străin sau mașina e înmatriculată în afara României, păstrează la tine actele originale.",
+    "Legea intră în vigoare după publicare, iar regulamentul Codului rutier trebuie modificat în cel mult 90 de zile de la intrarea ei în vigoare. Până atunci, regulile actuale rămân valabile.",
+    "Torpedou nu e un act oficial; păstrează originalele."
+  ],
+  "sources": [
+    {
+      "title": "Agerpres",
+      "url": "https://agerpres.ro/politic/2026/11/18/camera-deputatilor-soferii-nu-mai-sunt-obligati-sa-prezinte-politistilor-permisul-sau-talonul-in-for--1614516"
+    },
+    {
+      "title": "Spotmedia",
+      "url": "https://spotmedia.ro/stiri/social/soferii-nu-vor-mai-fi-obligati-sa-prezinte-buletinul-permisul-si-talonul-in-original-legea-merge-la-promulgare"
+    },
+    {
+      "title": "Digi24",
+      "url": "https://www.digi24.ro/digieconomic/financiar/soferii-nu-vor-mai-fi-amendati-daca-nu-au-permisul-si-talonul-in-format-fizic-ce-document-trebuie-sa-prezinte-politistilor-127569"
+    }
+  ],
+  "en": {
+    "statusLabel": "Law passed, awaiting promulgation",
+    "headline": "What the new law changes at roadside checks",
+    "paragraphs": [
+      "On 18.11.2026 the Chamber of Deputies, as the deciding chamber, passed a law that lets you show a paper or electronic copy of your ID card at a roadside check. The law was sent for promulgation. When we last checked, we found no confirmation that it had been published in the Official Gazette (Monitorul Oficial).",
+      "Driving licences and registration certificates issued in Romania would be checked by the police officer in the official databases instead of being asked for as originals.",
+      "The rule does not apply to documents issued abroad. If you have a foreign driving licence or the car is registered outside Romania, keep the original documents with you.",
+      "The law takes effect after publication, and the traffic code regulations must be updated within 90 days after that. Until then, the current rules still apply.",
+      "Torpedou is not an official document; keep the originals with you."
+    ]
+  }
+}

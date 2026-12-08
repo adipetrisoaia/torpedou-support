@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<title>Torpedou – Politica de confidențialitate / Privacy Policy</title>
+</head>
+<body>
+<main>
+<div class="brand">TORPEDOU<span>.</span></div>
+<nav aria-label="Navigare / Navigation">
+<a href="./">Suport</a>
+<a href="privacy.html">Confidențialitate</a>
+<a href="#ro">Română</a>
+<a href="#en" hreflang="en">English</a>
+</nav>
+
+<section id="ro" lang="ro">
+<h1>Politica de confidențialitate</h1>
+<p class="meta">În vigoare din: 2026-12-08</p>
+<p>Torpedou („aplicația”) ține evidența termenelor și a costurilor mașinii tale și păstrează pozele actelor într-un portofel criptat. Pe scurt: prin aplicație nu colectăm nimic. Datele tale stau pe dispozitivele tale și în iCloud-ul tău privat, unde noi nu avem acces.</p>
+
+<h2>Ce colectăm</h2>
+<p>Prin aplicație, nimic. Torpedou nu are conturi, server propriu care să primească datele tale, statistici de utilizare, reclame sau urmărire. Nu primim mașinile, termenele, costurile, actele sau vreo informație despre felul în care folosești aplicația. Primim doar ce alegi să ne trimiți pe e-mail (vezi „Dacă ne scrii”).</p>
+
+<h2>Unde stau datele</h2>
+<ul>
+<li>Mașinile, termenele, kilometrajul și costurile stau pe dispozitiv. Dacă ești conectat la iCloud, se sincronizează și prin baza de date privată din iCloud-ul tău (CloudKit), între dispozitivele tale. Apple le protejează ca pe celelalte date din iCloud. Noi nu avem acces la iCloud-ul tău.</li>
+<li>Actele din portofel (pozele și datele lor: tipul, titlul, titularul, data expirării și câmpurile citite la scanare) se criptează pe telefon cu AES-GCM pe 256 de biți înainte de a fi salvate. În iCloud ajung doar criptate, împreună cu câteva date tehnice (un identificator, ordinea, data adăugării și identificatorul cheii). Cheia stă în iCloud Keychain, pe care Apple îl criptează end-to-end, deci actele se pot deschide doar pe dispozitivele tale care au cheia. Dacă Keychain-ul nu se sincronizează prin iCloud, cheia rămâne doar pe acel telefon.</li>
+<li>Pentru widget, aplicația scrie pe telefon un mic fișier cu următoarele termene, în spațiul partajat cu widgetul. Fișierul nu conține nimic din portofel.</li>
+<li>Câteva setări (ora notificărilor, mașina activă, data ultimei verificări a textului legal) rămân pe dispozitiv.</li>
+<li>Ștergi oricând o mașină, un cost sau un act din aplicație; cu iCloud activ, ștergerea se sincronizează pe celelalte dispozitive.</li>
+</ul>
+
+<h2>Cât păstrăm datele și cum le ștergi pe toate</h2>
+<p>Datele din aplicație rămân pe dispozitivele tale și în iCloud-ul tău până le ștergi tu. Noi nu le avem, deci nu le putem păstra sau șterge în locul tău. Aplicația nu are un buton „șterge tot”. Ca să ștergi tot:</p>
+<ul>
+<li>Șterge mașinile (împreună cu termenele, kilometrajul și costurile lor) și actele din aplicație. Cu iCloud activ, ștergerea ajunge și în iCloud și pe celelalte dispozitive.</li>
+<li>Sau șterge datele Torpedou din iCloud din Configurări › numele tău › iCloud › Gestionează spațiul › Torpedou (denumirile pot diferi în funcție de versiunea iOS).</li>
+<li>Dacă ștergi aplicația, se șterg datele de pe acel telefon (inclusiv setările și fișierul widgetului), dar nu și copia din iCloud.</li>
+<li>Cheia portofelului rămâne în iCloud Keychain și după ce ștergi actele sau aplicația. Aplicația nu are încă o opțiune care să o șteargă. Fără acte, cheia nu mai deschide nimic. Dacă instalezi din nou aplicația cu același Apple ID, aceeași cheie e folosită pentru actele noi.</li>
+<li>Fișierele de export rămân acolo unde le-ai salvat, până le ștergi tu.</li>
+</ul>
+
+<h2>Camera și scanarea</h2>
+<p>Camera se folosește doar când alegi să scanezi un act. Poți alege și o poză sau un PDF; aplicația vede doar fișierele pe care le alegi. Textul se citește pe telefon, cu recunoașterea de text a Apple (Vision). Pe telefoanele care au Apple Intelligence, aplicația poate folosi și modelul Apple de pe dispozitiv pentru a găsi câmpurile. Nimic nu se trimite nicăieri. Imaginea scanată se păstrează doar dacă alegi să o salvezi în portofel, unde se criptează.</p>
+
+<h2>Face ID</h2>
+<p>Portofelul se deschide cu Face ID, Touch ID sau codul telefonului. Verificarea o face iOS, iar aplicația primește doar rezultatul: deblocat sau nu. Nu primim și nu stocăm date biometrice. Face ID e o barieră a aplicației; actele sunt protejate de criptare.</p>
+
+<h2>Notificările</h2>
+<p>Notificările sunt locale: le programează aplicația pe telefon, fără vreun server. Conțin tipul termenului (sau numele pe care l-ai dat unui termen propriu), câte zile au rămas și numărul mașinii (sau ultimele 6 caractere din VIN). Ce apare pe ecranul de blocare depinde de setările de notificări din iOS.</p>
+
+<h2>Widgetul</h2>
+<p>Widgetul arată următoarele termene, cu zilele rămase. Pe ecranul principal, pentru un termen propriu, arată numele pe care i l-ai dat. Pe ecranul de blocare, ca și pe ecranul principal, arată și numărul mașinii sau, dacă mașina nu are încă număr, ultimele 6 caractere din VIN. Oricine vede ecranul telefonului poate vedea aceste informații. Widgetul nu arată nimic din portofelul de acte.</p>
+
+<h2>Textul despre lege (<code>legal.json</code>)</h2>
+<p>Cel mult o dată la 7 zile, aplicația descarcă de pe <code>adipetrisoaia.github.io</code> un mic fișier, <code>legal.json</code>, cu textul actualizat din ecranul „Ce spune legea”. Este singura cerere de rețea pe care o face aplicația, în afara iCloud-ului și a App Store-ului. Nu se trimite niciun identificator și nicio informație personală. GitHub, care găzduiește fișierul și acest site, vede adresa IP a cererii și poate păstra jurnale standard, conform <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">declarației de confidențialitate GitHub</a>.</p>
+
+<h2>Plățile</h2>
+<p>Abonamentul Torpedou Pro se cumpără prin App Store. Plata, facturarea, reînnoirea și anularea le gestionează Apple, conform <a href="https://www.apple.com/legal/privacy/">politicii Apple</a>. Nu primim numele tău, Apple ID-ul sau datele cardului. Aplicația verifică pe telefon, prin StoreKit, dacă abonamentul e activ.</p>
+
+<h2>Copia de rezervă a actelor</h2>
+<p>Exportul actelor se face doar când îl pornești tu. Fișierul e criptat cu parola aleasă de tine și ajunge doar unde îl salvezi sau îl trimiți tu. Nu cunoaștem parola și nu o putem recupera.</p>
+
+<h2>Linkuri</h2>
+<p>Linkurile din aplicație (site-ul de suport, această politică, termenii Apple, e-mailul) se deschid în Safari sau Mail. Linkurile spre surse din ecranul „Ce spune legea” duc pe site-uri externe, care au propriile politici.</p>
+
+<h2>Dacă ne scrii</h2>
+<p>Dacă ne trimiți un e-mail, primim adresa ta și ce scrii în mesaj (plus ce atașezi). Le folosim doar ca să-ți răspundem, nu le dăm altcuiva și le ștergem când nu mai sunt necesare, cel târziu la 12 luni după încheierea conversației. E-mailul e găzduit de Gmail (Google). Nu ne trimite poze cu actele tale.</p>
+
+<h2>Operatorul și drepturile tale</h2>
+<p>Operatorul datelor din e-mailurile de suport este dezvoltatorul Torpedou, așa cum apare pe pagina aplicației din App Store. Conform GDPR, ai dreptul să ceri accesul la datele tale, rectificarea sau ștergerea lor, restricționarea prelucrării, portabilitatea lor și să te opui prelucrării. Scrie-ne la <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>. Poți depune și o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
+
+<h2>Copiii</h2>
+<p>Torpedou nu se adresează copiilor și nu colectează date personale de la nimeni, deci nici de la copii.</p>
+
+<h2>Modificări</h2>
+<p>Dacă politica se schimbă, actualizăm această pagină și data de mai sus.</p>
+
+<h2>Contact</h2>
+<p>Întrebări? Scrie-ne la <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>.</p>
+</section>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: 2026-12-08</p>
+<p>Torpedou (“the app”) keeps track of your car's deadlines and costs, and keeps photos of your documents in an encrypted wallet. The short version: we collect nothing through the app. Your data stays on your devices and in your private iCloud, which we cannot access.</p>
+
+<h2>What we collect</h2>
+<p>Nothing through the app. Torpedou has no accounts, no server of its own that receives your data, no usage analytics, no advertising and no tracking. We never receive your cars, deadlines, costs, documents or any information about how you use the app. We only receive what you choose to send us by email (see “If you email us”).</p>
+
+<h2>Where your data lives</h2>
+<ul>
+<li>Your cars, deadlines, odometer readings and costs are stored on your device. If you are signed in to iCloud, they also sync between your devices through the private database in your own iCloud (CloudKit). Apple protects them like your other iCloud data. We have no access to your iCloud.</li>
+<li>Wallet documents (the photos and their details: type, title, holder, expiry date and fields read during a scan) are encrypted on your phone with 256-bit AES-GCM before they are saved. Only the encrypted data reaches iCloud, along with a few technical fields (an identifier, the order, the date added and the key identifier). The key is kept in iCloud Keychain, which Apple encrypts end to end, so the documents can only be opened on your devices that have the key. If Keychain does not sync through iCloud, the key stays on that phone only.</li>
+<li>For the widget, the app writes a small file with your upcoming deadlines on the phone, in storage shared with the widget. It contains nothing from the wallet.</li>
+<li>A few settings (reminder time, active car, when the legal text was last checked) stay on the device.</li>
+<li>You can delete a car, a cost or a document in the app at any time; with iCloud on, the deletion syncs to your other devices.</li>
+</ul>
+
+<h2>How long data is kept and how to delete everything</h2>
+<p>App data stays on your devices and in your iCloud until you delete it. We don't have it, so we cannot keep or delete it for you. The app has no “delete everything” button. To delete everything:</p>
+<ul>
+<li>Delete your cars (with their deadlines, odometer readings and costs) and your documents in the app. With iCloud on, the deletion reaches iCloud and your other devices.</li>
+<li>Or remove Torpedou's iCloud data in Settings › your name › iCloud › Manage Storage › Torpedou (the names may differ between iOS versions).</li>
+<li>Deleting the app removes the data on that phone (including settings and the widget's file), but not the copy in iCloud.</li>
+<li>The wallet key stays in iCloud Keychain after you delete the documents or the app. The app has no option to remove it yet. Without the documents, the key opens nothing. If you reinstall the app with the same Apple ID, the same key is used for new documents.</li>
+<li>Export files stay wherever you saved them until you delete them.</li>
+</ul>
+
+<h2>Camera and scanning</h2>
+<p>The camera is used only when you choose to scan a document. You can also pick a photo or a PDF; the app sees only the files you pick. Text is read on your phone with Apple's text recognition (Vision). On phones with Apple Intelligence, the app may also use Apple's on-device model to find the fields. Nothing is sent anywhere. A scanned image is kept only if you choose to save it in the wallet, where it is encrypted.</p>
+
+<h2>Face ID</h2>
+<p>The wallet opens with Face ID, Touch ID or your phone's passcode. iOS performs the check, and the app receives only the result: unlocked or not. We never receive or store biometric data. Face ID is a gate in the app; your documents are protected by encryption.</p>
+
+<h2>Notifications</h2>
+<p>Notifications are local: the app schedules them on your phone, with no server involved. They contain the type of deadline (or the name you gave a custom deadline), the days left and the car's plate (or the last 6 characters of the VIN). What appears on the Lock Screen depends on your iOS notification settings.</p>
+
+<h2>Widget</h2>
+<p>The widget shows your upcoming deadlines with the days left. On the Home Screen, a custom deadline appears with the name you gave it. On the Lock Screen, as on the Home Screen, it also shows the plate or, for a car without a plate yet, the last 6 characters of the VIN. Anyone who can see your phone's screen can see this. The widget never shows anything from the document wallet.</p>
+
+<h2>Legal text (<code>legal.json</code>)</h2>
+<p>At most once every 7 days, the app downloads a small file, <code>legal.json</code>, from <code>adipetrisoaia.github.io</code> with the updated text for the “What the law says” screen. This is the app's only network request apart from iCloud and the App Store. No identifier or personal information is sent. GitHub, which hosts that file and this site, sees the IP address of the request and may keep standard server logs under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+<h2>Payments</h2>
+<p>Torpedou Pro is bought through the App Store. Apple handles payment, billing, renewal and cancellation under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We never receive your name, Apple ID or card details. The app checks on your phone, through StoreKit, whether the subscription is active.</p>
+
+<h2>Document backup</h2>
+<p>A document export happens only when you start it. The file is encrypted with a password you choose and goes only where you save or send it. We don't know the password and cannot recover it.</p>
+
+<h2>Links</h2>
+<p>Links in the app (the support site, this policy, Apple's terms, email) open in Safari or Mail. The source links on the “What the law says” screen lead to external websites with their own policies.</p>
+
+<h2>If you email us</h2>
+<p>If you email us, we receive your address and what you write (plus any attachments). We use them only to reply to you, never share them with anyone else, and delete them when they are no longer needed, at the latest 12 months after the conversation ends. Email is hosted by Gmail (Google). Please don't send us photos of your documents.</p>
+
+<h2>Controller and your rights</h2>
+<p>The controller for support emails is the developer of Torpedou, as shown on the app's App Store page. Under the GDPR you have the right to access your data, to have it corrected or deleted, to restrict or object to its processing, and to data portability. Email <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>. You can also complain to the Romanian supervisory authority, ANSPDCP (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal), at <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
+
+<h2>Children</h2>
+<p>Torpedou is not directed at children and does not collect personal information from anyone, children included.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the date above.</p>
+
+<h2>Contact</h2>
+<p>Questions? Email <a href="mailto:appsupportap@gmail.com">appsupportap@gmail.com</a>.</p>
+</section>
+
+<footer>Torpedou este o aplicație independentă, neafiliată vreunei instituții publice sau vreunui asigurător. Torpedou is an independent app, not affiliated with any public authority or insurer.</footer>
+</main>
+</body>
+</html>
